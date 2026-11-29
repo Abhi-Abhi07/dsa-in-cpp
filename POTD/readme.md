@@ -8,6 +8,7 @@ This folder contains my solutions for the daily LeetCode challenges. All solutio
 
 | Date | Problem Name | Code | Solution Link |
 | :--- | :--- | :--- | :--- |
+| Nov 29 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | [C++](./process-restricted-friend-requests.cpp) | [View on LeetCode](https://leetcode.com/problems/process-restricted-friend-requests/solutions/8628567/c-disjoint-set-union-union-find-with-res-102t/) |
 | Nov 28 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [C++](./maximum-number-of-items-from-sale-ii.cpp) | [View on LeetCode](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/solutions/8628230/2-value-vs-1-value-items-greedy-harmonic-qwx0/) |
 | Nov 27 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [C++](./maximum-number-of-items-from-sale-i.cpp) | [View on LeetCode](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/solutions/8627233/unbounded-knapsack-dp-factor-precomputat-3zt9/) |
 | Nov 26 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | [C++](./stone-removal-game.cpp) | [View on LeetCode](https://leetcode.com/problems/stone-removal-game/solutions/8627158/simple-turn-by-turn-simulation-o1-time-o-p6uu/) |
