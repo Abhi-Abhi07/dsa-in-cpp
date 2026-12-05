@@ -8,6 +8,7 @@ This folder contains my solutions for the daily LeetCode challenges. All solutio
 
 | Date | Problem Name | Code | Solution Link |
 | :--- | :--- | :--- | :--- |
+| Dec 3 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | [C++](./sort-items-by-groups-respecting-dependencies.cpp) | [View on LeetCode](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/solutions/8635315/clean-two-level-topological-sort-kahns-a-s0y6/) |
 | Dec 2 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | [C++](./smallest-string-with-swaps.cpp) | [View on LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/solutions/8632078/simple-optimal-group-connected-indices-w-re1w/) |
 | Dec 1 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | [C++](./ugly-number-iii.cpp) | [View on LeetCode](https://leetcode.com/problems/ugly-number-iii/solutions/8630936/beats-100-binary-search-inclusion-exclus-083w/) |
 | Nov 30 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | [C++](./apply-discount-every-n-orders.cpp) | [View on LeetCode](https://leetcode.com/problems/apply-discount-every-n-orders/solutions/8629339/clean-fast-hash-map-modulo-counter-o1-lo-lwzp/) |
