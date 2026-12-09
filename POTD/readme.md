@@ -8,6 +8,7 @@ This folder contains my solutions for the daily LeetCode challenges. All solutio
 
 | Date | Problem Name | Code | Solution Link |
 | :--- | :--- | :--- | :--- |
+| Dec 8 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | [C++](./minimum-average-difference.cpp) | [View on LeetCode](https://leetcode.com/problems/minimum-average-difference/solutions/8639911/intuitive-running-sum-approach-step-by-s-gtsd/) |
 | Dec 7 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | [C++](./minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) | [View on LeetCode](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/solutions/8639107/clean-optimal-greedy-approach-on-time-o1-8o81/) |
 | Dec 6 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | [C++](./valid-arrangement-of-pairs.cpp) | [View on LeetCode](https://leetcode.com/problems/valid-arrangement-of-pairs/solutions/8639124/clean-eulerian-path-hierholzers-algorith-vbg8/) |
 | Dec 5 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | [C++](./resulting-string-after-adjacent-removals.cpp) | [View on LeetCode](https://leetcode.com/problems/resulting-string-after-adjacent-removals/solutions/8636538/intuitive-stack-approach-step-by-step-br-tbw5/) |
