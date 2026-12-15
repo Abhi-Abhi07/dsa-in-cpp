@@ -8,6 +8,7 @@ This folder contains my solutions for the daily LeetCode challenges. All solutio
 
 | Date | Problem Name | Code | Solution Link |
 | :--- | :--- | :--- | :--- |
+| Dec 10 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | [C++](./replace-elements-in-an-array.cpp) | [View on LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/solutions/8647831/clean-direct-index-mapping-static-array-7r57i/) |
 | Dec 9 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | [C++](./match-substring-after-replacement.cpp) | [View on LeetCode](https://leetcode.com/problems/match-substring-after-replacement/solutions/8647029/intuitive-2d-boolean-array-approach-step-nx8u/) |
 | Dec 8 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | [C++](./minimum-average-difference.cpp) | [View on LeetCode](https://leetcode.com/problems/minimum-average-difference/solutions/8639911/intuitive-running-sum-approach-step-by-s-gtsd/) |
 | Dec 7 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | [C++](./minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) | [View on LeetCode](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/solutions/8639107/clean-optimal-greedy-approach-on-time-o1-8o81/) |
