@@ -8,6 +8,7 @@ This folder contains my solutions for the daily LeetCode challenges. All solutio
 
 | Date | Problem Name | Code | Solution Link |
 | :--- | :--- | :--- | :--- |
+| Dec 12 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [C++](./maximum-product-of-three-elements-after-one-replacement.cpp) | [View on LeetCode](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/solutions/8650072/intuitive-greedy-math-approach-step-by-s-taqj/) |
 | Dec 11 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | [C++](./subsequence-after-one-replacement.cpp) | [View on LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/solutions/8649930/clean-two-greedy-pointers-0-vs-1-replace-hece/) |
 | Dec 10 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | [C++](./replace-elements-in-an-array.cpp) | [View on LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/solutions/8647831/clean-direct-index-mapping-static-array-7r57i/) |
 | Dec 9 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | [C++](./match-substring-after-replacement.cpp) | [View on LeetCode](https://leetcode.com/problems/match-substring-after-replacement/solutions/8647029/intuitive-2d-boolean-array-approach-step-nx8u/) |
