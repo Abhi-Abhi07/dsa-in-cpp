@@ -8,6 +8,7 @@ This folder contains my solutions for the daily LeetCode challenges. All solutio
 
 | Date | Problem Name | Code | Solution Link |
 | :--- | :--- | :--- | :--- |
+| Dec 13 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | [C++](./replace-all-digits-with-characters.cpp) | [View on LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/solutions/8650662/clean-in-place-ascii-shift-odd-indices-o-tqxp/) |
 | Dec 12 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [C++](./maximum-product-of-three-elements-after-one-replacement.cpp) | [View on LeetCode](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/solutions/8650072/intuitive-greedy-math-approach-step-by-s-taqj/) |
 | Dec 11 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | [C++](./subsequence-after-one-replacement.cpp) | [View on LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/solutions/8649930/clean-two-greedy-pointers-0-vs-1-replace-hece/) |
 | Dec 10 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | [C++](./replace-elements-in-an-array.cpp) | [View on LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/solutions/8647831/clean-direct-index-mapping-static-array-7r57i/) |
