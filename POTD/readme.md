@@ -8,6 +8,7 @@ This folder contains my solutions for the daily LeetCode challenges. All solutio
 
 | Date | Problem Name | Code | Solution Link |
 | :--- | :--- | :--- | :--- |
+| Dec 16 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | [C++](./longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) | [View on LeetCode](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/solutions/8652550/c-no-extra-space-test-both-replacements-mq3fo/) |
 | Dec 15 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | [C++](./find-all-groups-of-farmland.cpp) | [View on LeetCode](https://leetcode.com/problems/find-all-groups-of-farmland/solutions/8652276/intuitive-in-place-matrix-sweep-step-by-krljd/) |
 | Dec 14 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | [C++](./count-fertile-pyramids-in-a-land.cpp) | [View on LeetCode](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/solutions/8650713/intuitive-bottom-up-dp-vertical-flip-app-4yp8/) |
 | Dec 13 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | [C++](./replace-all-digits-with-characters.cpp) | [View on LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/solutions/8650662/clean-in-place-ascii-shift-odd-indices-o-tqxp/) |
