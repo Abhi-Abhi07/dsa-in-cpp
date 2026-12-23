@@ -8,6 +8,7 @@ This folder contains my solutions for the daily LeetCode challenges. All solutio
 
 | Date | Problem Name | Code | Solution Link |
 | :--- | :--- | :--- | :--- |
+| Dec 21 | [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | [C++](./check-if-an-original-string-exists-given-two-encoded-strings.cpp) | [View on LeetCode](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/solutions/8658143/c-track-wildcard-diff-instead-of-decodin-p22e/) |
 | Dec 20 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | [C++](./sum-of-subarray-ranges.cpp) | [View on LeetCode](https://leetcode.com/problems/sum-of-subarray-ranges/solutions/8656801/clean-monotonic-stack-contribution-techn-w51v/) |
 | Dec 19 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | [C++](./check-if-string-is-a-prefix-of-array.cpp) | [View on LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/solutions/8655590/c-0ms-beats-100-on-the-fly-character-com-43em/) |
 | Dec 18 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | [C++](./minimum-cost-to-divide-array-into-subarrays.cpp) | [View on LeetCode](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/solutions/8654486/clean-1d-dp-contribution-technique-no-2d-lzl7/) |
