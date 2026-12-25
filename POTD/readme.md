@@ -8,6 +8,7 @@ This folder contains my solutions for the daily LeetCode challenges. All solutio
 
 | Date | Problem Name | Code | Solution Link |
 | :--- | :--- | :--- | :--- |
+| Dec 23 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | [C++](./total-appeal-of-a-string.cpp) | [View on LeetCode](https://leetcode.com/problems/total-appeal-of-a-string/solutions/8660669/clean-contribution-technique-last-occurr-g27d/) |
 | Dec 22 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | [C++](./minimum-deletions-for-at-most-k-distinct-characters.cpp) | [View on LeetCode](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/solutions/8659807/clean-greedy-frequency-sorting-on-time-o-ms57/) |
 | Dec 21 | [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | [C++](./check-if-an-original-string-exists-given-two-encoded-strings.cpp) | [View on LeetCode](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/solutions/8658143/c-track-wildcard-diff-instead-of-decodin-p22e/) |
 | Dec 20 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | [C++](./sum-of-subarray-ranges.cpp) | [View on LeetCode](https://leetcode.com/problems/sum-of-subarray-ranges/solutions/8656801/clean-monotonic-stack-contribution-techn-w51v/) |
