@@ -8,6 +8,7 @@ This folder contains my solutions for the daily LeetCode challenges. All solutio
 
 | Date | Problem Name | Code | Solution Link |
 | :--- | :--- | :--- | :--- |
+| Dec 26 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | [C++](./toggle-light-bulbs.cpp) | [View on LeetCode](https://leetcode.com/problems/toggle-light-bulbs/solutions/8663257/c-simple-fixed-size-boolean-array-auto-s-kht6/) |
 | Dec 25 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | [C++](./bulb-switcher-ii.cpp) | [View on LeetCode](https://leetcode.com/problems/bulb-switcher-ii/solutions/8663246/c-0ms-beats-100-why-only-the-first-3-bul-92t3/) |
 | Dec 24 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | [C++](./bulb-switcher.cpp) | [View on LeetCode](https://leetcode.com/problems/bulb-switcher/solutions/8661882/clean-perfect-squares-math-trick-no-simu-vxgu/) |
 | Dec 23 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | [C++](./total-appeal-of-a-string.cpp) | [View on LeetCode](https://leetcode.com/problems/total-appeal-of-a-string/solutions/8660669/clean-contribution-technique-last-occurr-g27d/) |
