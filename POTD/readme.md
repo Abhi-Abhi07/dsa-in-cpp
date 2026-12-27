@@ -8,6 +8,7 @@ This folder contains my solutions for the daily LeetCode challenges. All solutio
 
 | Date | Problem Name | Code | Solution Link |
 | :--- | :--- | :--- | :--- |
+| Dec 25 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | [C++](./bulb-switcher-ii.cpp) | [View on LeetCode](https://leetcode.com/problems/bulb-switcher-ii/solutions/8663246/c-0ms-beats-100-why-only-the-first-3-bul-92t3/) |
 | Dec 24 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | [C++](./bulb-switcher.cpp) | [View on LeetCode](https://leetcode.com/problems/bulb-switcher/solutions/8661882/clean-perfect-squares-math-trick-no-simu-vxgu/) |
 | Dec 23 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | [C++](./total-appeal-of-a-string.cpp) | [View on LeetCode](https://leetcode.com/problems/total-appeal-of-a-string/solutions/8660669/clean-contribution-technique-last-occurr-g27d/) |
 | Dec 22 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | [C++](./minimum-deletions-for-at-most-k-distinct-characters.cpp) | [View on LeetCode](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/solutions/8659807/clean-greedy-frequency-sorting-on-time-o-ms57/) |
