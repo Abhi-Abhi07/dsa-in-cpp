@@ -8,6 +8,7 @@ This folder contains my solutions for the daily LeetCode challenges. All solutio
 
 | Date | Problem Name | Code | Solution Link |
 | :--- | :--- | :--- | :--- |
+| Dec 28 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | [C++](./minimum-lights-to-illuminate-a-road.cpp) | [View on LeetCode](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/solutions/8665039/2-step-greedy-approach-propagate-reach-t-cuiq/) |
 | Dec 27 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | [C++](./traffic-signal-color.cpp) | [View on LeetCode](https://leetcode.com/problems/traffic-signal-color/solutions/8665031/clean-early-return-conditional-checks-o1-artx/) |
 | Dec 26 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | [C++](./toggle-light-bulbs.cpp) | [View on LeetCode](https://leetcode.com/problems/toggle-light-bulbs/solutions/8663257/c-simple-fixed-size-boolean-array-auto-s-kht6/) |
 | Dec 25 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | [C++](./bulb-switcher-ii.cpp) | [View on LeetCode](https://leetcode.com/problems/bulb-switcher-ii/solutions/8663246/c-0ms-beats-100-why-only-the-first-3-bul-92t3/) |
