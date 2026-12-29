@@ -8,6 +8,7 @@ This folder contains my solutions for the daily LeetCode challenges. All solutio
 
 | Date | Problem Name | Code | Solution Link |
 | :--- | :--- | :--- | :--- |
+| Dec 29 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | [C++](./maximum-profit-from-valid-topological-order-in-dag.cpp) | [View on LeetCode](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/solutions/8666835/clean-bitmask-dp-prerequisite-masks-on-2-izbw/) |
 | Dec 28 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | [C++](./minimum-lights-to-illuminate-a-road.cpp) | [View on LeetCode](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/solutions/8665039/2-step-greedy-approach-propagate-reach-t-cuiq/) |
 | Dec 27 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | [C++](./traffic-signal-color.cpp) | [View on LeetCode](https://leetcode.com/problems/traffic-signal-color/solutions/8665031/clean-early-return-conditional-checks-o1-artx/) |
 | Dec 26 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | [C++](./toggle-light-bulbs.cpp) | [View on LeetCode](https://leetcode.com/problems/toggle-light-bulbs/solutions/8663257/c-simple-fixed-size-boolean-array-auto-s-kht6/) |
