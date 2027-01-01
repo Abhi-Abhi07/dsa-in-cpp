@@ -8,6 +8,7 @@ This folder contains my solutions for the daily LeetCode challenges. All solutio
 
 | Date | Problem Name | Code | Solution Link |
 | :--- | :--- | :--- | :--- |
+| Jan 1 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | [C++](./first-bad-version.cpp) | [View on LeetCode](https://leetcode.com/problems/first-bad-version/solutions/8670412/clean-overflow-safe-binary-search-olog-n-f52t/) |
 | Dec 31 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | [C++](./find-center-of-star-graph.cpp) | [View on LeetCode](https://leetcode.com/problems/find-center-of-star-graph/solutions/8669113/intuitive-o1-star-graph-observation-step-tglj/) |
 | Dec 30 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | [C++](./kth-distinct-string-in-an-array.cpp) | [View on LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/solutions/8667644/c-simple-frequency-count-order-preservin-qv7p/) |
 | Dec 29 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | [C++](./maximum-profit-from-valid-topological-order-in-dag.cpp) | [View on LeetCode](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/solutions/8666835/clean-bitmask-dp-prerequisite-masks-on-2-izbw/) |
