@@ -8,6 +8,7 @@ This folder contains my solutions for the daily LeetCode challenges. All solutio
 
 | Date | Problem Name | Code | Solution Link |
 | :--- | :--- | :--- | :--- |
+| Jan 2 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | [C++](./second-largest-digit-in-a-string.cpp) | [View on LeetCode](https://leetcode.com/problems/second-largest-digit-in-a-string/solutions/8671902/simple-optimal-single-pass-digit-trackin-x2m9/) |
 | Jan 1 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | [C++](./first-bad-version.cpp) | [View on LeetCode](https://leetcode.com/problems/first-bad-version/solutions/8670412/clean-overflow-safe-binary-search-olog-n-f52t/) |
 | Dec 31 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | [C++](./find-center-of-star-graph.cpp) | [View on LeetCode](https://leetcode.com/problems/find-center-of-star-graph/solutions/8669113/intuitive-o1-star-graph-observation-step-tglj/) |
 | Dec 30 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | [C++](./kth-distinct-string-in-an-array.cpp) | [View on LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/solutions/8667644/c-simple-frequency-count-order-preservin-qv7p/) |
